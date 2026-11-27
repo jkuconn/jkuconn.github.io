@@ -26,6 +26,7 @@ Conservation biology professional with experience in natural resource management
 - Cartography and map design
 - Microsoft Excel
 - Database management
+- Git and GitHub
 
 ### Natural Resource Management and Biology
 
