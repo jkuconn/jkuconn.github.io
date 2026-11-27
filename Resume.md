@@ -163,6 +163,13 @@ Relevant coursework:
 - Earth Dynamics
 - Remote Sensing
 
+## Accomplishments
+
+- Co-authored a peer-reviewed scientific publication in the journal *Zootaxa* (2019).
+- Contributed scientific illustrations and taxonomic expertise to published aquatic research.
+- Completed 36-hour professional wetland delineation training.
+- Developed GIS projects involving spatial modeling, environmental analysis, Python scripting, and spatial databases.
+
 ## Publications
 
 Claudia E. Tausz, John R. Beaver, Thomas R. Renicker, Julia A. Klepach, Amina I. Pollard, Richard M. Mitchell (2019).
