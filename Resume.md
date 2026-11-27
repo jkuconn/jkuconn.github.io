@@ -27,6 +27,7 @@ Conservation biology professional with experience in natural resource management
 - Microsoft Excel
 - Database management
 - Git and GitHub
+- Markdown and technical documentation
 
 ### Natural Resource Management and Biology
 
